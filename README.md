@@ -10,40 +10,13 @@ I am a computer science student building practical AI tools, scalable backend sy
 
 ## Featured Projects
 
-<table>
-  <tr>
-    <td width="50%" style="padding: 18px; background: rgba(196,181,253,0.20); border: 1px solid rgba(167,139,250,0.45); border-radius: 16px; vertical-align: top;">
-      <a href="https://github.com/Nausheen2206/Search_Rescue_Robot">
-        <strong>🤖 Search &amp; Rescue Robot</strong>
-      </a>
-      <p>AI-assisted robot that detects survivors and hazards to support safer rescue operations.</p>
-      <code>Python</code> <code>Raspberry Pi</code> <code>YOLO11</code>
-    </td>
-    <td width="50%" style="padding: 18px; background: rgba(196,181,253,0.20); border: 1px solid rgba(167,139,250,0.45); border-radius: 16px; vertical-align: top;">
-      <a href="https://github.com/Nausheen2206/Tale-Treasury">
-        <strong>📖 Tale Treasury</strong>
-      </a>
-      <p>An interactive story world with branching tales, reader accounts, and collectible trophies.</p>
-      <code>React</code> <code>Node.js</code> <code>MongoDB</code>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" style="padding: 18px; background: rgba(196,181,253,0.20); border: 1px solid rgba(167,139,250,0.45); border-radius: 16px; vertical-align: top;">
-      <a href="https://github.com/Nausheen2206/ECG-based-arrhythmia-detection">
-        <strong>💓 ECG-Based Arrhythmia Detection</strong>
-      </a>
-      <p>Deep-learning experiments comparing single-lead and 12-lead ECG classification on PTB-XL.</p>
-      <code>Deep Learning</code> <code>ECG</code> <code>PTB-XL</code>
-    </td>
-    <td width="50%" style="padding: 18px; background: rgba(196,181,253,0.20); border: 1px solid rgba(167,139,250,0.45); border-radius: 16px; vertical-align: top;">
-      <a href="https://github.com/Nausheen2206/OmniRoute">
-        <strong>🗺️ OmniRoute</strong>
-      </a>
-      <p>Event-driven order fulfillment and fleet routing with Saga orchestration.</p>
-      <code>Java</code> <code>Kafka</code> <code>Spring Boot</code>
-    </td>
-  </tr>
-</table>
+<div align="center">
+  <a href="https://github.com/Nausheen2206/Search_Rescue_Robot"><img src="assets/project-cards/search-rescue-robot.png" alt="Search &amp; Rescue Robot: AI-assisted survivor and hazard detection with Python, Raspberry Pi, and YOLO11." width="49%" /></a>
+  <a href="https://github.com/Nausheen2206/Tale-Treasury"><img src="assets/project-cards/tale-treasury.png" alt="Tale Treasury: branching interactive stories, reader accounts, and collectible trophies." width="49%" /></a>
+  <br />
+  <a href="https://github.com/Nausheen2206/ECG-based-arrhythmia-detection"><img src="assets/project-cards/ecg-arrhythmia-detection.png" alt="ECG-Based Arrhythmia Detection: deep-learning ECG classification on PTB-XL." width="49%" /></a>
+  <a href="https://github.com/Nausheen2206/OmniRoute"><img src="assets/project-cards/omniroute.png" alt="OmniRoute: event-driven order fulfillment and fleet routing with Saga orchestration." width="49%" /></a>
+</div>
 
 ---
 
