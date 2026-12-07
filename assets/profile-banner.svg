@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title description">
+  <title id="title">Nausheen — AI, Systems, Web</title>
+  <desc id="description">A dark violet and cyan banner with a dotted N monogram.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#111827"/>
+      <stop offset="1" stop-color="#0d1117"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#c084fc"/>
+      <stop offset="1" stop-color="#22d3ee"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop offset="0" stop-color="#a855f7" stop-opacity=".2"/>
+      <stop offset="1" stop-color="#a855f7" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="1" fill="#c4b5fd" opacity=".22"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="320" rx="26" fill="url(#background)"/>
+  <rect x="1" y="1" width="1198" height="318" rx="25" fill="none" stroke="#a855f7" stroke-opacity=".45" stroke-width="2"/>
+  <circle cx="1020" cy="80" r="290" fill="url(#glow)"/>
+  <path d="M750 0h450v320H620z" fill="url(#grid)" opacity=".55"/>
+  <path d="M790 320 1120 0M940 320l260-250M1040 320l160-150" fill="none" stroke="url(#accent)" stroke-opacity=".22" stroke-width="2"/>
+  <g fill="url(#accent)">
+    <circle cx="95" cy="92" r="9"/>
+    <circle cx="95" cy="132" r="9"/>
+    <circle cx="95" cy="172" r="9"/>
+    <circle cx="95" cy="212" r="9"/>
+    <circle cx="123" cy="120" r="9"/>
+    <circle cx="151" cy="148" r="9"/>
+    <circle cx="179" cy="176" r="9"/>
+    <circle cx="207" cy="204" r="9"/>
+    <circle cx="235" cy="92" r="9"/>
+    <circle cx="235" cy="132" r="9"/>
+    <circle cx="235" cy="172" r="9"/>
+    <circle cx="235" cy="212" r="9"/>
+  </g>
+  <text x="300" y="151" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="58" font-weight="700" letter-spacing="3">NAUSHEEN</text>
+  <rect x="302" y="176" width="58" height="4" rx="2" fill="url(#accent)"/>
+  <text x="302" y="220" fill="#c4b5fd" font-family="Segoe UI, Arial, sans-serif" font-size="21" font-weight="600" letter-spacing="5">AI  ·  SYSTEMS  ·  WEB</text>
+  <text x="302" y="258" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="15" letter-spacing="2">BUILDING PRACTICAL, POLISHED SOFTWARE</text>
+  <g fill="#c4b5fd">
+    <circle cx="1070" cy="95" r="3" opacity=".8"/>
+    <circle cx="1110" cy="135" r="2" opacity=".55"/>
+    <circle cx="1030" cy="185" r="2" opacity=".65"/>
+    <circle cx="1150" cy="225" r="3" opacity=".5"/>
+  </g>
+</svg>

@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/n-monogram.svg" alt="N Logo" width="120" height="120"/>
+  <img src="assets/profile-banner.svg" alt="Nausheen — AI, Systems, Web" width="100%"/>
 </div>
 
 ## About Me
@@ -8,7 +8,7 @@ I am a computer science student building practical AI tools, scalable backend sy
 
 ---
 
-## Featured Projects
+## Featured Projects <sub>Click or tap a card to explore the project</sub>
 
 <div align="center">
   <a href="https://github.com/Nausheen2206/Search_Rescue_Robot"><img src="assets/project-cards/search-rescue-robot.png" alt="Search &amp; Rescue Robot: AI-assisted survivor and hazard detection with Python, Raspberry Pi, and YOLO11." width="49%" /></a>
