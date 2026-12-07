@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="400" viewBox="0 0 960 400" role="img" aria-labelledby="title description">
+  <title id="title">OmniRoute project card</title>
+  <desc id="description">Event-driven order fulfillment and fleet routing with Saga orchestration.</desc>
+  <defs>
+    <linearGradient id="surface" x1="0" y1="0" x2="960" y2="400" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFCFF"/>
+      <stop offset="1" stop-color="#E9DEFF"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="960" y2="400" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#8B5CF6" stop-opacity=".78"/>
+      <stop offset="1" stop-color="#C4B5FD" stop-opacity=".82"/>
+    </linearGradient>
+    <linearGradient id="sheen" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#FFFFFF" stop-opacity=".9"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="card-clip">
+      <rect x="3" y="3" width="954" height="394" rx="28"/>
+    </clipPath>
+    <style>
+      .title { fill: #30234F; font: 700 42px 'Segoe UI', Arial, sans-serif; }
+      .copy { fill: #5E5672; font: 23px 'Segoe UI', Arial, sans-serif; }
+      .tag { fill: #46385F; font: 600 17px 'Segoe UI', Arial, sans-serif; }
+      .meta { fill: #7658B6; font: 600 15px 'Segoe UI', Arial, sans-serif; letter-spacing: 1.6px; }
+      .action { fill: #8B5CF6; font: 700 17px 'Segoe UI', Arial, sans-serif; letter-spacing: 1px; }
+    </style>
+  </defs>
+  <rect x="3" y="3" width="954" height="394" rx="28" fill="url(#surface)" stroke="url(#edge)" stroke-width="3"/>
+  <rect x="5" y="5" width="950" height="150" rx="26" fill="url(#sheen)" clip-path="url(#card-clip)"/>
+  <path d="M32 6h896" stroke="#FFFFFF" stroke-opacity=".95" stroke-width="3" stroke-linecap="round"/>
+  <image href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAF4AAABeCAYAAACq0qNuAAAEDklEQVR4nO2dT1LbMBTGZQ9TaNoeoOuucoOegDNwiSzY9gDddqFL9AycoDfoquvuocFh5Y6YiFFk/Xv6+2y9bwYIjm3gpy+fniwHDS/HeWYZ9G7HnlknejmyXeo5hhTwLti/f7G/bCPaf2WfczdCFHgT8C2BjmkIaAOAwevQewLuawAI/GDwYqdrBXrPwF0NEArfC56Al2kAI3h1A7mcMf794YsN4OHb7Z8Y+Bfg9RboHTp3AHc1QAj8UQIn6PHQ9f1Vk15/MJfcw8mS8dLtvTmdA4G73C+db3L9q+N19Qo9tyQ/1fUyXRaO7xk6B3SikP2l80+K8y/A99yZcgtEFaC6j2276Vi1s5XwjVHTG3SbJDgBVoerbjO9Gnw8R5PbexPP0KGGnvfmnPcLx5Pbl25nDsW63hg1pPIae69kakryFXFDjvfIFyG+520i8I009lzNuKTX7Lqz9W3QymiY5/koHvSe79wADhIjkOPFgIqixqFQF8eMA8jxhQZSrlcLOT5ThRJzHoqaRiLwmV0fejyBbyQCn9H1kOMIfCMR+Eyuh+5P4BuJwGdwcUyfQOAbTAkKEfhE6HQ9fiVOlyLHNxrlEvgGbhci8JG38KVe0yHwkfdNporAe6RCl49zNASBZ2E3rObWFdvgxHPJzjTX74FqzpUHQMjZALVzHeWcKy84ow9VSehS49rf6LWmXEef8UI/ft4yqfu7B7bGQRJqx3MDBBW66XvbcbE/r7bbUYDXZYLs2p5LNaGjBF9SrXO9S/AcQa6jquN5QMa7Oljo+09Dji8tUcejBB9T1QiArUahqwPPG778W0GX4JvU8RxZ3rbQuDboh0CniqiSHxhVNWp80A+ON/VCOtHQzrmLjA+Fnnpel8N1+C3BV8l4LMN0TLpao8tZ7+BdWdwK+v3dA2gA1kpRGV+rMsk1+sXUsUZnPDboNmFzeJLjU6CXBs6RX5/JPucaMlCp8YceCt7L3tTxKVcRa/+xvOLtIdXreNdMUet8PSCCzHqfCMEmAr828LY4aR0zmwNvyk0dMoaOtZtrNeTwRMe7ltyp9W7nHiQ5j6d/sGV01jZQwapheprnm49x//AT+0AFs+OTwJMSokZ8knETkvOkeEm+0xPb0QCqkRbgyfVlpHN9Aw+tbkhxEjEjvhqjhlyfVwueswaeXF9W0yPbyZXOFo6nCqdQJSOgKzJGDcEvC13IW05S3sfJx80KXs17gg+Tysvkdq/jT+fSRz8ZKQ26GbxcBfDc+xL8/NDfLpK9PvKs3C2efv+p37UAcwGXGqZH/5rdqlT4vTfAXovfUOhW8L5l63X4vTXA3tDfQaAvwPuAhzTAFhti7ygsoMAvwEOBQxtha5oiYasanj0ZH6MtNsKUAbaq/3llxSMG1bpJAAAAAElFTkSuQmCC" x="44" y="40" width="88" height="88" preserveAspectRatio="xMidYMid meet"/>
+  <text x="160" y="62" class="meta">FEATURED PROJECT  /  04</text>
+  <text x="160" y="112" class="title">OmniRoute</text>
+  <text x="44" y="177" class="copy">Event-driven order fulfillment and fleet routing</text>
+  <text x="44" y="207" class="copy">with Saga orchestration.</text>
+  <path d="M44 237h872" stroke="#FFFFFF" stroke-opacity=".9" stroke-width="2"/>
+  <text x="44" y="270" class="meta">TECH STACK</text>
+  <g><rect x="44" y="292" width="88" height="34" rx="17" fill="#FFFFFF" fill-opacity=".72" stroke="#8B5CF6" stroke-opacity=".24"/><circle cx="61" cy="309" r="4" fill="#8B5CF6"/><text x="74" y="315" class="tag">Java</text></g><g><rect x="140" y="292" width="92" height="34" rx="17" fill="#FFFFFF" fill-opacity=".72" stroke="#8B5CF6" stroke-opacity=".24"/><circle cx="157" cy="309" r="4" fill="#8B5CF6"/><text x="170" y="315" class="tag">Kafka</text></g><g><rect x="240" y="292" width="152" height="34" rx="17" fill="#FFFFFF" fill-opacity=".72" stroke="#8B5CF6" stroke-opacity=".24"/><circle cx="257" cy="309" r="4" fill="#8B5CF6"/><text x="270" y="315" class="tag">Spring Boot</text></g>
+  <path d="M44 350h872" stroke="#FFFFFF" stroke-opacity=".9" stroke-width="2"/>
+  <text x="44" y="381" class="action">OPEN REPOSITORY</text>
+  <path d="M230 375h30m-9-9 9 9-9 9" fill="none" stroke="#8B5CF6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

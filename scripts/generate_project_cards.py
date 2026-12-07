@@ -1,9 +1,54 @@
+import base64
 import html
 import textwrap
 from pathlib import Path
 
 
 PROJECTS = [
+    {
+        "slug": "search-rescue-robot",
+        "name": "Search & Rescue Robot",
+        "description": [
+            "AI-assisted robot detects survivors and hazards",
+            "to support safer rescue operations.",
+        ],
+        "stack": ["Python", "Raspberry Pi", "YOLO11"],
+        "accent": "#8B5CF6",
+        "icon_asset": "assets/project-cards/icons/search-rescue-robot.png",
+    },
+    {
+        "slug": "tale-treasury",
+        "name": "Tale Treasury",
+        "description": [
+            "An interactive story world with branching tales,",
+            "reader accounts, and collectible trophies.",
+        ],
+        "stack": ["React", "Node.js", "MongoDB"],
+        "accent": "#8B5CF6",
+        "icon_asset": "assets/project-cards/icons/tale-treasury.png",
+    },
+    {
+        "slug": "ecg-arrhythmia-detection",
+        "name": "ECG-Based Arrhythmia Detection",
+        "description": [
+            "Deep-learning experiments comparing single-lead and",
+            "12-lead ECG classification on PTB-XL.",
+        ],
+        "stack": ["Deep Learning", "ECG", "PTB-XL"],
+        "accent": "#8B5CF6",
+        "icon_asset": "assets/project-cards/icons/ecg-arrhythmia-detection.png",
+    },
+    {
+        "slug": "omniroute",
+        "name": "OmniRoute",
+        "description": [
+            "Event-driven order fulfillment and fleet routing",
+            "with Saga orchestration.",
+        ],
+        "stack": ["Java", "Kafka", "Spring Boot"],
+        "accent": "#8B5CF6",
+        "icon_asset": "assets/project-cards/icons/omniroute.png",
+    },
     {
         "slug": "course-in-llms",
         "name": "Course-in-LLM-s",
@@ -48,21 +93,6 @@ PROJECTS = [
         """,
     },
     {
-        "slug": "tale-treasury",
-        "name": "Tale-Treasury",
-        "description": [
-            "An interactive story world with branching tales, reader",
-            "accounts, and collectible trophies.",
-        ],
-        "stack": ["React", "Vite", "Node.js", "Express", "MongoDB", "Groq"],
-        "accent": "#FBBF24",
-        "icon": """
-            <path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v17H6.5A2.5 2.5 0 0 1 4 17.5v-12Z"/>
-            <path d="M4 6h13M8 10h8M8 13h6M8 16h5"/>
-            <path d="m19 3 1 2 2 .3-1.5 1.4.4 2-1.9-1-1.9 1 .4-2L17 5.3l2-.3 1-2Z" transform="translate(-2 1) scale(.8)"/>
-        """,
-    },
-    {
         "slug": "studyflow-ai",
         "name": "StudyFlow AI",
         "description": [
@@ -100,62 +130,78 @@ def render_card(project, index):
     description = [html.escape(line) for line in project["description"]]
     accent = project["accent"]
     chips = []
-    chip_x = 28
-    chip_y = 176
+    chip_x = 44
+    chip_y = 292
 
     for label in project["stack"]:
         label = html.escape(label)
-        chip_width = max(54, len(label) * 7 + 24)
-        if chip_x + chip_width > 612:
-            chip_x = 28
-            chip_y += 32
+        chip_width = max(88, len(label) * 10 + 42)
+        if chip_x + chip_width > 916:
+            chip_x = 44
+            chip_y += 42
         chips.append(
-            f'<g><rect x="{chip_x}" y="{chip_y}" width="{chip_width}" height="24" rx="12" fill="#202938" stroke="#364152"/>'
-            f'<circle cx="{chip_x + 12}" cy="{chip_y + 12}" r="3" fill="{accent}"/>'
-            f'<text x="{chip_x + 21}" y="{chip_y + 16}" class="tag">{label}</text></g>'
+            f'<g><rect x="{chip_x}" y="{chip_y}" width="{chip_width}" height="34" rx="17" fill="#FFFFFF" fill-opacity=".72" stroke="{accent}" stroke-opacity=".24"/>'
+            f'<circle cx="{chip_x + 17}" cy="{chip_y + 17}" r="4" fill="{accent}"/>'
+            f'<text x="{chip_x + 30}" y="{chip_y + 23}" class="tag">{label}</text></g>'
         )
         chip_x += chip_width + 8
 
-    icon = textwrap.dedent(project["icon"]).strip()
-    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="640" height="280" viewBox="0 0 640 280" role="img" aria-labelledby="title description">
+    if "icon_asset" in project:
+        icon_path = Path(__file__).resolve().parent.parent / project["icon_asset"]
+        icon_data = base64.b64encode(icon_path.read_bytes()).decode("ascii")
+        icon_markup = (
+            f'<image href="data:image/png;base64,{icon_data}" '
+            'x="44" y="40" width="88" height="88" preserveAspectRatio="xMidYMid meet"/>'
+        )
+    else:
+        icon = textwrap.dedent(project["icon"]).strip()
+        icon_markup = (
+            f'<rect x="44" y="40" width="88" height="88" rx="24" fill="{accent}" '
+            f'fill-opacity=".14" stroke="{accent}" stroke-opacity=".3" stroke-width="2"/>'
+            f'<g transform="translate(76 68) scale(2.3)" fill="none" stroke="{accent}" '
+            f'stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">{icon}</g>'
+        )
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="960" height="400" viewBox="0 0 960 400" role="img" aria-labelledby="title description">
   <title id="title">{title} project card</title>
   <desc id="description">{description[0]} {description[1]}</desc>
   <defs>
-    <linearGradient id="surface" x1="0" y1="0" x2="640" y2="280" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#151D2B"/>
-      <stop offset="1" stop-color="#101722"/>
+    <linearGradient id="surface" x1="0" y1="0" x2="960" y2="400" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFCFF"/>
+      <stop offset="1" stop-color="#E9DEFF"/>
     </linearGradient>
-    <linearGradient id="edge" x1="0" y1="0" x2="640" y2="280" gradientUnits="userSpaceOnUse">
-      <stop stop-color="{accent}" stop-opacity=".72"/>
-      <stop offset="1" stop-color="#334155" stop-opacity=".7"/>
+    <linearGradient id="edge" x1="0" y1="0" x2="960" y2="400" gradientUnits="userSpaceOnUse">
+      <stop stop-color="{accent}" stop-opacity=".78"/>
+      <stop offset="1" stop-color="#C4B5FD" stop-opacity=".82"/>
     </linearGradient>
+    <linearGradient id="sheen" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#FFFFFF" stop-opacity=".9"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="card-clip">
+      <rect x="3" y="3" width="954" height="394" rx="28"/>
+    </clipPath>
     <style>
-      .title {{ fill: #F1F5F9; font: 600 19px 'Segoe UI', Arial, sans-serif; }}
-      .copy {{ fill: #AAB7C8; font: 13px 'Segoe UI', Arial, sans-serif; }}
-      .tag {{ fill: #D8E1EC; font: 11px 'Segoe UI', Arial, sans-serif; }}
-      .meta {{ fill: #78879A; font: 10px 'Segoe UI', Arial, sans-serif; letter-spacing: 1.4px; }}
-      .action {{ fill: {accent}; font: 600 11px 'Segoe UI', Arial, sans-serif; letter-spacing: 1px; }}
-      .card-surface {{ transition: stroke .2s ease, fill .2s ease; }}
-      svg:hover .card-surface {{ stroke: {accent}; }}
+      .title {{ fill: #30234F; font: 700 42px 'Segoe UI', Arial, sans-serif; }}
+      .copy {{ fill: #5E5672; font: 23px 'Segoe UI', Arial, sans-serif; }}
+      .tag {{ fill: #46385F; font: 600 17px 'Segoe UI', Arial, sans-serif; }}
+      .meta {{ fill: #7658B6; font: 600 15px 'Segoe UI', Arial, sans-serif; letter-spacing: 1.6px; }}
+      .action {{ fill: {accent}; font: 700 17px 'Segoe UI', Arial, sans-serif; letter-spacing: 1px; }}
     </style>
   </defs>
-  <rect class="card-surface" x="1" y="1" width="638" height="278" rx="18" fill="url(#surface)" stroke="url(#edge)" stroke-width="1.5"/>
-  <path d="M520 1h100a18 18 0 0 1 18 18v92c-45-13-88-44-118-110Z" fill="{accent}" opacity=".055"/>
-  <rect x="24" y="24" width="48" height="48" rx="14" fill="{accent}" fill-opacity=".12" stroke="{accent}" stroke-opacity=".35"/>
-  <g transform="translate(36 36)" fill="none" stroke="{accent}" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
-    {icon}
-  </g>
-  <text x="90" y="35" class="meta">SELECTED PROJECT  /  {index:02d}</text>
-  <text x="90" y="61" class="title">{name}</text>
-  <path d="M28 91h584" stroke="#263244"/>
-  <text x="28" y="119" class="copy">{description[0]}</text>
-  <text x="28" y="140" class="copy">{description[1]}</text>
-  <text x="28" y="163" class="meta">TECH STACK</text>
+  <rect x="3" y="3" width="954" height="394" rx="28" fill="url(#surface)" stroke="url(#edge)" stroke-width="3"/>
+  <rect x="5" y="5" width="950" height="150" rx="26" fill="url(#sheen)" clip-path="url(#card-clip)"/>
+  <path d="M32 6h896" stroke="#FFFFFF" stroke-opacity=".95" stroke-width="3" stroke-linecap="round"/>
+  {icon_markup}
+  <text x="160" y="62" class="meta">FEATURED PROJECT  /  {index:02d}</text>
+  <text x="160" y="112" class="title">{name}</text>
+  <text x="44" y="177" class="copy">{description[0]}</text>
+  <text x="44" y="207" class="copy">{description[1]}</text>
+  <path d="M44 237h872" stroke="#FFFFFF" stroke-opacity=".9" stroke-width="2"/>
+  <text x="44" y="270" class="meta">TECH STACK</text>
   {"".join(chips)}
-  <path d="M28 235h584" stroke="#263244"/>
-  <text x="28" y="258" class="action">OPEN REPOSITORY</text>
-  <path d="M151 254h22m-7-7 7 7-7 7" fill="none" stroke="{accent}" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
-  <circle cx="603" cy="253" r="3" fill="{accent}" opacity=".8"/>
+  <path d="M44 350h872" stroke="#FFFFFF" stroke-opacity=".9" stroke-width="2"/>
+  <text x="44" y="381" class="action">OPEN REPOSITORY</text>
+  <path d="M230 375h30m-9-9 9 9-9 9" fill="none" stroke="{accent}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>
 """
 
