@@ -12,7 +12,7 @@ I am a computer science student building practical AI tools, scalable backend sy
 
 <div align="center">
   <a href="https://github.com/Nausheen2206/Search_Rescue_Robot"><img src="assets/project-cards/search-rescue-robot.png" alt="Search &amp; Rescue Robot: AI-assisted survivor and hazard detection with Python, Raspberry Pi, and YOLO11." width="49%" /></a>
-  <a href="https://github.com/Nausheen2206/Tale-Treasury"><img src="assets/project-cards/tale-treasury.png" alt="Tale Treasury: branching interactive stories, reader accounts, and collectible trophies." width="49%" /></a>
+  <a href="https://github.com/JanaGokulG/Tale-Treasury/tree/production"><img src="assets/project-cards/tale-treasury.png" alt="Tale Treasury: branching interactive stories, reader accounts, and collectible trophies." width="49%" /></a>
   <br />
   <a href="https://github.com/Nausheen2206/ECG-based-arrhythmia-detection"><img src="assets/project-cards/ecg-arrhythmia-detection.png" alt="ECG-Based Arrhythmia Detection: deep-learning ECG classification on PTB-XL." width="49%" /></a>
   <a href="https://github.com/Nausheen2206/OmniRoute"><img src="assets/project-cards/omniroute.png" alt="OmniRoute: event-driven order fulfillment and fleet routing with Saga orchestration." width="49%" /></a>
